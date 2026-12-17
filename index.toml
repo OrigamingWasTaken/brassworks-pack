@@ -3350,7 +3350,7 @@ metafile = true
 
 [[files]]
 file = "mods/companion.pw.toml"
-hash = "5925bdc4041c1368a417fa130e787a1b0f7f183d713dd6f9c95cca2da5521ae6"
+hash = "dde3a2b4481456a3dac70382514fb68fd4e950a3008153ad8e10affd95bd560a"
 metafile = true
 
 [[files]]
@@ -4334,7 +4334,7 @@ metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
-hash = "1804036ece9138bc59d574e060880c2bf5d92edb31b4c867c404d0155a7b528a"
+hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
 metafile = true
 
 [[files]]
@@ -4359,7 +4359,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiwi.pw.toml"
-hash = "25ba0161d302e9b1bf735fa3eadceeb6fc273a44ec05fa5da38392edf235b217"
+hash = "c8467cb6639000d1be9e801702e028fd2ce9c0dce6f35e1be4c9264667c9efe6"
 metafile = true
 
 [[files]]
@@ -4488,9 +4488,8 @@ hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
 metafile = true
 
 [[files]]
-file = "mods/midgardd.pw.toml"
-hash = "1982346573f60ab5b1188e1c91a2287392919ec5a7312a9cdc83f1de6a480d07"
-metafile = true
+file = "mods/midgard-1.1-1.21.1.jar"
+hash = "9a987d30abfca82a61e55bcc15ed81371f125cfe6ced660f601c1b02d03fa16b"
 
 [[files]]
 file = "mods/miners-delight.pw.toml"
@@ -4594,7 +4593,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "bd206f6d20276b512533c79e3e40c4d9b5bef75d23c368197c867f6b967ed744"
+hash = "6514f98b34602b789fc2dbcafe7a67468d1c94d74965a0142a79b7ab23628a9a"
 metafile = true
 
 [[files]]
@@ -4619,7 +4618,7 @@ metafile = true
 
 [[files]]
 file = "mods/particular-reforged.pw.toml"
-hash = "c3b9367586198034e872ba757d2b346d35b6c8d9cebd22e784a1457dde34573a"
+hash = "45d6f9ac203536d03136d75dff52c381daf72311af19bc12805a007b31c8f112"
 metafile = true
 
 [[files]]
