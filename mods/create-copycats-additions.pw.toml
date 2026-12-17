@@ -1,0 +1,13 @@
+name = "Create: Copycats + Additions"
+filename = "copycats-plus-additions-1.5.0-neo.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VlyXK1Jp/versions/gsMyIXPX/copycats-plus-additions-1.5.0-neo.jar"
+hash-format = "sha512"
+hash = "d3ff16efd4ebf60e68e35c0f69dac0696f7fc1b8a1fc499f8be019457b817405224acf19ee9db8abbec57cb9b10e65c42fc0e9e3797819ff60cd735f31a33697"
+
+[update]
+[update.modrinth]
+mod-id = "VlyXK1Jp"
+version = "gsMyIXPX"

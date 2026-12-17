@@ -1,0 +1,43 @@
+[limits]
+	#Maximum number of visual objects stored in one projector buffer. Reusing an existing object ID does not count as a new object.
+	# Default: 1024
+	# Range: 1 ~ 65536
+	maxObjectsPerProjector = 1024
+	#Maximum number of points accepted by projector.polyline(id, points, options).
+	# Default: 2048
+	# Range: 2 ~ 65536
+	maxPointsPerPolyline = 2048
+	#Maximum accepted ttl option in seconds. ttl=0 is always allowed and means persistent.
+	# Default: 600
+	# Range: 0 ~ 86400
+	maxTtlSeconds = 600
+	#Maximum string length for visual object IDs used by line/polyline/box/marker/remove.
+	# Default: 96
+	# Range: 1 ~ 512
+	maxObjectIdLength = 96
+	#Maximum accepted line/polyline/box width option.
+	# Default: 2.0
+	# Range: 0.001 ~ 64.0
+	maxWidth = 2.0
+	#Maximum accepted marker size option.
+	# Default: 64.0
+	# Range: 0.001 ~ 256.0
+	maxMarkerSize = 64.0
+
+[defaults]
+	#Default RGB color for visuals when options.color is omitted. Use a decimal RGB integer from 0 to 16777215; 3407752 equals 0x33ff88.
+	# Default: 3407752
+	# Range: 0 ~ 16777215
+	defaultColor = 3407752
+	#Default width for lines, polylines, and boxes when options.width is omitted. The effective value is clamped to limits.maxWidth.
+	# Default: 0.0625
+	# Range: 0.001 ~ 64.0
+	defaultWidth = 0.0625
+	#Default ttl in seconds when options.ttl is omitted. 0 means persistent. The effective value is clamped to limits.maxTtlSeconds.
+	# Default: 0.0
+	# Range: 0.0 ~ 86400.0
+	defaultTtlSeconds = 0.0
+	#Default marker radius when options.size is omitted. The effective value is clamped to limits.maxMarkerSize.
+	# Default: 0.35
+	# Range: 0.001 ~ 256.0
+	defaultMarkerSize = 0.35

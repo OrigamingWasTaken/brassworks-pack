@@ -1,0 +1,13 @@
+name = "Create: Cats Don't Care (CCDC)"
+filename = "create-cats-dont-care-1.0.0+1.21.1+neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/q0amtIqG/versions/Dtz9evWB/create-cats-dont-care-1.0.0%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "b1bab404775cfee1f705b51efd418c7571a7db684758f722a9fd8f90035e3e7d51f0de748538642ce378aa6f90f239c38b7aa4ff6631f45f3bd86a69ebdef21d"
+
+[update]
+[update.modrinth]
+mod-id = "q0amtIqG"
+version = "Dtz9evWB"

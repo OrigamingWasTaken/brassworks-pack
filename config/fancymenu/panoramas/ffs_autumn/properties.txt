@@ -1,0 +1,9 @@
+type = panorama
+
+panorama-meta {
+  name = ffs_autumn
+  speed = 0.5
+  fov = 85.0
+  angle = 20.0
+  start_rotation = -1
+}

@@ -1,0 +1,36 @@
+#Programmable display pixel density in parts per block (PPB). Minecraft's normal 16x16 block texture density is 16 PPB; all display axes derive from the same value so rendered pixels stay square.
+[display]
+	#Pixel density in parts per block. The default 256 PPB gives 112x112 pixels on small displays and 160x112 pixels on large displays.
+	# Default: 256
+	# Range: > 16
+	ppb = 256
+
+#Create Display Link telemetry exposed to Computer Control Desks.
+[telemetry]
+	#Maximum number of Display Link telemetry sources retained by one endpoint.
+	# Default: 128
+	# Range: 1 ~ 4096
+	maxSourcesPerEndpoint = 128
+	#Maximum entries returned for item/fluid list telemetry. Counts still report the full list size.
+	# Default: 128
+	# Range: 1 ~ 4096
+	maxListEntries = 128
+	#Age in ticks after which a source is marked stale without being removed.
+	# Default: 220
+	# Range: 1 ~ 72000
+	staleAfterTicks = 220
+	#Interval in ticks for validating whether known Display Links still exist and target the endpoint.
+	# Default: 20
+	# Range: 1 ~ 1200
+	validationIntervalTicks = 20
+	#Interval in ticks for rescanning the local Sable sublevel for Simulated docking connectors.
+	# Default: 40
+	# Range: 1 ~ 1200
+	dockScanIntervalTicks = 40
+
+#Optional runtime diagnostics. Enabled diagnostics are written to the normal INFO log.
+[debug]
+	#Enable verbose Radar diagnostics on the server and connected clients.
+	radar = false
+	#Enable display binding, touch and draw diagnostics on the server and connected clients.
+	display = false

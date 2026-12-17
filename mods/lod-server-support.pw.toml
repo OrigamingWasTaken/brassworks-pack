@@ -1,0 +1,13 @@
+name = "LOD Server Support"
+filename = "lod-server-support-neoforge-0.22.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lKiXKLvv/versions/x4N5ehZC/lod-server-support-neoforge-0.22.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "f416b49a760804c9f618512d3321263ec5727d2f72e314f60adc2d211c38b905748fc8153bde9f1c5cdd28b5d78f8111285579325679d1d3cd453c60f5cd52ce"
+
+[update]
+[update.modrinth]
+mod-id = "lKiXKLvv"
+version = "x4N5ehZC"

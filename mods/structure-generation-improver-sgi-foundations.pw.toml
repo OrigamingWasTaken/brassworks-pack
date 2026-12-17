@@ -1,0 +1,13 @@
+name = "Structure Generation Improver (SGI: Foundations!)"
+filename = "structure_generation_improver-2.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8NXpf3Um/versions/QFntKDEr/structure_generation_improver-2.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "5f04beb3f02e865ffa581c5aae870351b296839666d6c5666c633a9a33104e234d8bb1e9c60c5f2513274f454670656db26cd754f975481d5d72d9ae519592db"
+
+[update]
+[update.modrinth]
+mod-id = "8NXpf3Um"
+version = "QFntKDEr"

@@ -1,0 +1,16 @@
+type = custom_gui_screens
+
+custom_gui {
+  identifier = ffs_menu
+  title = FFS
+  allow_esc = false
+  transparent_world_background = false
+  transparent_world_background_overlay = false
+  pause_game = false
+  popup_mode = false
+  popup_mode_background_overlay = false
+}
+
+overridden_screens {
+  net.minecraft.client.gui.screens.TitleScreen = ffs_menu
+}

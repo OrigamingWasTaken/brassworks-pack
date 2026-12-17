@@ -1,0 +1,13 @@
+name = "Starter Structure"
+filename = "starterstructure-1.21.1-5.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gi80Z09B/versions/RgoPQNM1/starterstructure-1.21.1-5.0.jar"
+hash-format = "sha512"
+hash = "0eba566da4b59689a60c902aa2bc58a4d0db3d64461d466f9d097f240f620d509ff6a516ed9725b838c379d363c450cde00017ab6ecb80f393bae8a620d6b023"
+
+[update]
+[update.modrinth]
+mod-id = "gi80Z09B"
+version = "RgoPQNM1"

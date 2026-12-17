@@ -1,0 +1,13 @@
+name = "Roxy"
+filename = "roxy-1.21.1-NeoForge-0.4.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ap78bKTp/versions/NLiP3Sr3/roxy-1.21.1-NeoForge-0.4.2.jar"
+hash-format = "sha512"
+hash = "379c121bafb901cead5aed8a5f995e96d9bc36a635f870451ef4275873dfb19f5d3540ecdc1c2f0717ce68e24b9f20b6c3b9219744f8e1adb9034e5dcf094aaf"
+
+[update]
+[update.modrinth]
+mod-id = "Ap78bKTp"
+version = "NLiP3Sr3"

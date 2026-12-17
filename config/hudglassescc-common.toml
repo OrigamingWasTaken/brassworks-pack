@@ -1,0 +1,18 @@
+#HUD width in characters. Cells stretch to fill the screen, so fewer = bigger text.
+# Default: 80
+# Range: 4 ~ 256
+hudWidth = 80
+#HUD height in characters.
+# Default: 28
+# Range: 1 ~ 128
+hudHeight = 28
+#Maximum distance in blocks between modem and bound player for the HUD to update.
+#Set to -1 for unlimited (default). Player must also be in the same dimension.
+# Default: -1
+# Range: -1 ~ 100000
+maxRangeBlocks = -1
+#Whether the HUD + Ender Modem pocket upgrade can be crafted
+#(pocket computer + HUD Modem + Ender Modem).
+#Set to false to disable that recipe on this server. Pocket computers that already
+#have the upgrade keep working; only crafting new ones is blocked.
+allowPocketHudEnderCraft = true

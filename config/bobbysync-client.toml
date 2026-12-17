@@ -1,0 +1,9 @@
+#BobbySync Client Configuration
+#Show download progress and status in the client's chat.
+chatLogging = true
+#Show progress above the hotbar instead of in chat (prevents spam).
+useActionBar = true
+#Maximum bandwidth to use for sync in MB/s. (0 = unlimited, we recommend 10+)
+# Default: 6
+# Range: 0 ~ 100
+bandwidthLimitMBps = 6

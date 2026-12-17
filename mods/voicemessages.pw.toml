@@ -1,0 +1,13 @@
+name = "Voice Messages"
+filename = "voicemessages-neoforge-1.0.14-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WWLeFuHa/versions/EMJ5tqkD/voicemessages-neoforge-1.0.14-1.21.1.jar"
+hash-format = "sha512"
+hash = "f2b6eb8d0488c1df7884141597939905321c5fab8975cdf013f0ea47f27f9543f425ad033f090610df7e1d15f4e454b6d39d77a9f9466e9661c91ee22d79186e"
+
+[update]
+[update.modrinth]
+mod-id = "WWLeFuHa"
+version = "EMJ5tqkD"

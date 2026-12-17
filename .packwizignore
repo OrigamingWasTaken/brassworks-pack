@@ -1,0 +1,6 @@
+# kept out of the pack (per-player or generated)
+kubejs/config/web_server.json
+config/emi-accelerator/stack-cache.emic
+config/emi-accelerator/reload-timings.json
+config/fancymenu/user_variables.db
+README.md

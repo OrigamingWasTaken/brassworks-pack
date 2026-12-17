@@ -1,0 +1,14 @@
+#Control steps applied per mouse-Y unit while a combined input is held.
+# Default: 0.15
+# Range: 0.001 ~ 10.0
+combinedLeverSensitivity = 0.15
+combinedLeverInvertY = false
+#Maximum combined-input packets per second.
+# Default: 20
+# Range: 1 ~ 20
+combinedLeverPacketRate = 20
+#Normalized display-surface movement per raw mouse unit while a display Combined channel is held.
+# Default: 0.0025
+# Range: 1.0E-4 ~ 0.05
+displayPointerSensitivity = 0.0025
+freezeCameraOnlyWithValidTarget = true

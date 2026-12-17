@@ -1,0 +1,138 @@
+#Max range for optical entity sensor scans at full FOV (360 degrees).
+# Default: 96.0
+# Range: 4.0 ~ 4096.0
+opticalSensorRange = 96.0
+#Minimum FOV in degrees for optical entity sensors.
+# Default: 15.0
+# Range: 1.0 ~ 360.0
+opticalSensorMinFov = 15.0
+#Maximum FOV in degrees for optical entity sensors.
+# Default: 360.0
+# Range: 15.0 ~ 360.0
+opticalSensorMaxFov = 360.0
+#Max range boost multiplier at minimum FOV for optical entity sensor.
+# Default: 2.0
+# Range: 1.0 ~ 64.0
+opticalSensorZoomMultiplier = 2.0
+#Max range for directional optical sensor scans at full FOV.
+# Default: 90.0
+# Range: 4.0 ~ 4096.0
+directionalOpticalSensorRange = 90.0
+#Maximum field of view in degrees for directional optical sensors.
+# Default: 125.0
+# Range: 5.0 ~ 180.0
+directionalOpticalSensorFovDegrees = 125.0
+#Minimum FOV in degrees for directional optical sensors.
+# Default: 10.0
+# Range: 1.0 ~ 180.0
+directionalOpticalSensorMinFov = 10.0
+#Max range boost multiplier at minimum FOV for directional optical sensor.
+# Default: 5.6888889
+# Range: 1.0 ~ 64.0
+directionalOpticalSensorZoomMultiplier = 5.6888889
+#Max range for long range optical sensor scans at full FOV.
+# Default: 96.0
+# Range: 4.0 ~ 4096.0
+longRangeOpticalSensorRange = 96.0
+#Maximum field of view in degrees for long range optical sensors.
+# Default: 125.0
+# Range: 5.0 ~ 180.0
+longRangeOpticalSensorFovDegrees = 125.0
+#Minimum FOV in degrees for long range optical sensors.
+# Default: 10.0
+# Range: 1.0 ~ 180.0
+longRangeOpticalSensorMinFov = 10.0
+#Max range boost multiplier at minimum FOV for long range optical sensor.
+# Default: 9.375
+# Range: 1.0 ~ 64.0
+longRangeOpticalSensorZoomMultiplier = 9.375
+#Server ticks between optical sensor scans.
+# Default: 10
+# Range: 1 ~ 200
+opticalSensorScanIntervalTicks = 10
+#Max entities processed per optical scan.
+# Default: 64
+# Range: 1 ~ 512
+opticalSensorMaxTargetsPerScan = 64
+#Distance where optical sensor still reports exact entity type.
+# Default: 56.0
+# Range: 1.0 ~ 4096.0
+opticalSensorTypePrecisionDistance = 56.0
+#Distance where optical sensor still reports player names.
+# Default: 40.0
+# Range: 1.0 ~ 4096.0
+opticalSensorNamePrecisionDistance = 40.0
+#Max range for radar sensor scans.
+# Default: 64.0
+# Range: 4.0 ~ 4096.0
+radarSensorRange = 64.0
+#Additional range added to radar per adjacent radar booster block.
+# Default: 224.0
+# Range: 0.0 ~ 4096.0
+radarBoosterRangeBonus = 224.0
+#Maximum number of adjacent radar boosters that provide a range bonus.
+# Default: 2
+# Range: 0 ~ 6
+radarBoosterMaxCount = 2
+#Multiplier applied to booster range bonus when a 2-block antenna (lightning rods or iron bars) is installed on radar or any booster.
+# Default: 1.8660714
+# Range: 1.0 ~ 16.0
+radarBoosterAntennaMultiplier = 1.8660714
+#Server ticks between radar scans.
+# Default: 8
+# Range: 1 ~ 200
+radarSensorScanIntervalTicks = 8
+#Max entities processed per radar scan.
+# Default: 72
+# Range: 1 ~ 512
+radarSensorMaxTargetsPerScan = 72
+#Distance where radar still reports exact entity type.
+# Default: 28.0
+# Range: 1.0 ~ 4096.0
+radarSensorTypePrecisionDistance = 28.0
+#Distance where radar still reports player names.
+# Default: 18.0
+# Range: 1.0 ~ 4096.0
+radarSensorNamePrecisionDistance = 18.0
+#Base position error for radar detections.
+# Default: 0.45
+# Range: 0.0 ~ 16.0
+radarSensorBaseError = 0.45
+#Additional radar error per block of distance.
+# Default: 0.02
+# Range: 0.0 ~ 2.0
+radarSensorDistanceErrorScale = 0.02
+#Extra radar error multiplier for each block below sea level.
+# Default: 0.018
+# Range: 0.0 ~ 2.0
+radarSensorBelowSeaPenaltyScale = 0.018
+#Height band above sea level where radar still has a near-sea penalty.
+# Default: 18.0
+# Range: 0.0 ~ 128.0
+radarSensorNearSeaBand = 18.0
+#Radar penalty strength while inside near-sea band.
+# Default: 0.015
+# Range: 0.0 ~ 2.0
+radarSensorNearSeaPenaltyScale = 0.015
+#Radar quality bonus for being above near-sea band.
+# Default: 0.004
+# Range: 0.0 ~ 1.0
+radarSensorHighAltitudeBonusScale = 0.004
+#Allow sensors to reveal player names when in name precision distance.
+sensorRevealPlayerNames = true
+#Max entity hitbox volume considered object_small.
+# Default: 0.8
+# Range: 1.0E-4 ~ 128.0
+sensorSmallVolumeMax = 0.8
+#Max entity hitbox volume considered object_mid.
+# Default: 3.5
+# Range: 1.0E-4 ~ 256.0
+sensorMidVolumeMax = 3.5
+#Enable CBC cannon mount peripherals. Disable to avoid conflicts with other mods that add the same peripheral.
+cbcPeripheralEnabled = true
+#Allow computers to rotate CBC cannon mounts without respecting in-game turning limits.
+cbcFreeRotationEnabled = true
+#Max cannon weight (CBC getWeightForStress) allowed for computer free rotation. -1 = no limit.
+# Default: -1.0
+# Range: -1.0 ~ 1000000.0
+cbcFreeRotationMaxWeight = -1.0
