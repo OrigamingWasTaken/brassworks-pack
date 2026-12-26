@@ -3061,6 +3061,10 @@ file = "config/voxyseedgen-server.json"
 hash = "11273624122dd2acce73155e38d8bbab774c73731da80f0a4274881376ab3a02"
 
 [[files]]
+file = "config/voxyseedgen.json"
+hash = "f424236fdaf025ab9a41153ac5eddd78ef60f776d10faccde5bcf5ee2af4b744"
+
+[[files]]
 file = "config/vsfluidlink-server.toml"
 hash = "dd632397a47ee8924601cb367471eb833750c1c1e6fd22075fe46e52722cc8d6"
 
