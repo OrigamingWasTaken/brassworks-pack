@@ -2942,7 +2942,7 @@ hash = "d1864204fa3d8a874fb7461f7f1989fca45993ffa42125c5610c1ca1a7d307a5"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "608786349573d05ed6c27f068955a7a9f2e7d832719bd635888606a2d1db4282"
+hash = "93f0b626a884e5405a1756bb81dcf9b3998c8661bf7de217901659537b0904f5"
 
 [[files]]
 file = "config/voicemessages_server.json"
@@ -4096,7 +4096,7 @@ metafile = true
 
 [[files]]
 file = "mods/e4mc.pw.toml"
-hash = "b937a400500620773a44f670ba690ddac9ad71e9f3fed82658eae1670358118f"
+hash = "642767513d3cc03bdeb63a4d85b3911ae52febb278d5fd99487dc6e199eab631"
 metafile = true
 
 [[files]]
