@@ -17,7 +17,7 @@ lod:
   distance:
     default_chunks: 512 # Fallback for dimensions not listed below; range 1–2048, 0 = off.
     by_dimension: # Fresh-install defaults; 0 turns LODs off in that dimension.
-      "minecraft:overworld": 512 # Overworld radius in chunks.
+      "minecraft:overworld": 192 # Overworld radius in chunks.
       "minecraft:the_nether": 64 # Nether radius in chunks.
       "minecraft:the_end": 512 # End radius in chunks.
 
@@ -26,7 +26,7 @@ lod:
 # of the LOD store. With generation off, existing terrain can still be served.
 # Higher concurrency can fill missing terrain sooner, but competes with gameplay.
 generation:
-  enabled: true # Generate missing terrain; disabling stops new jobs, existing jobs finish.
+  enabled: false # Generate missing terrain; disabling stops new jobs, existing jobs finish.
   concurrency:
     global: 40 # Maximum concurrent generations across the server; range 1–512.
     per_player: 40 # Maximum per player; cannot exceed the global limit.

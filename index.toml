@@ -2210,7 +2210,7 @@ hash = "84d298b56e296bd6ffe84f933ddc33d86513df114a65c2fd3f3a9dee2280ea78"
 
 [[files]]
 file = "config/lss-server-config.yaml"
-hash = "d17aff00e8b132c520520e63c7aee7d578f6a730871bac6108e3df1128245d06"
+hash = "e6d5887624a877f088c1efc7395d507bad19c87f28aad78a3585af7f514d6cfb"
 
 [[files]]
 file = "config/map_atlases-client-1.toml.bak"
