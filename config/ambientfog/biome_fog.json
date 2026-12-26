@@ -5,7 +5,7 @@
   "sodiumFogOcclusionAutoDisabled": true,
   "sodiumCloudDistanceAutoSet": true,
   "masterEnabled": true,
-  "airHazeEnabled": true,
+  "airHazeEnabled": false,
   "airHazeIntensity": 1.0,
   "airHazeSpawnRate": 1.0,
   "airHazeSize": 1.0,
