@@ -4999,8 +4999,8 @@ hash = "72817b94a481d4a023a4eb7a3007374a5682ae6ffccbf7dcb5142df2639bf553"
 metafile = true
 
 [[files]]
-file = "mods/sable_player_ragdoll-1.21.1-0.8.1-nomobs.jar"
-hash = "2ce6899d277912e3b3b9b10e958f27efc869c21af187cce89aed617ae2899c2c"
+file = "mods/sable_player_ragdoll-1.21.1-0.8.1-nomobs-fix1.jar"
+hash = "e02968c619a72c7704750370f47f25e7b12c208b755d51b50f0af295346aad23"
 
 [[files]]
 file = "mods/sablecompat.pw.toml"
