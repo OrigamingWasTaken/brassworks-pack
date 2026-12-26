@@ -5305,3 +5305,11 @@ metafile = true
 file = "shaderpacks/complementary-unbound.pw.toml"
 hash = "9ceebab8640099bd51b9ad88bbf2d3938772ba03a836c6f6e116ba33924541e7"
 metafile = true
+
+[[files]]
+file = "voxyseedgen-datapacks/beltborne_lanterns_generated/data/beltborne_lanterns/tags/item/lamps.json"
+hash = "e9b9d5836f0c45184e790ca9414b297f1af2034149c77d3c910237e407cf4af2"
+
+[[files]]
+file = "voxyseedgen-datapacks/beltborne_lanterns_generated/pack.mcmeta"
+hash = "40e89be99a648ecc1170de21e03df6f0e1810d84c7c80fe5d27c549d7ec28531"
