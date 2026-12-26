@@ -107,7 +107,7 @@
     "fogBlendHorizonShift": -5.004417
   },
   "haze": {
-    "enabled": true,
+    "enabled": false,
     "color": 15398143,
     "nightColor": 3866805,
     "strength": 2.0,
@@ -296,7 +296,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11402751,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -311,7 +311,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.0,
         "size": 1.151187,
@@ -336,7 +336,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16711592,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -351,7 +351,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0962757,
         "spawnRate": 1.0,
         "size": 1.151187,
@@ -376,7 +376,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11206143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -391,7 +391,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -416,7 +416,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14938367,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -431,7 +431,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4004905,
         "spawnRate": 1.199681,
         "size": 1.3031793,
@@ -456,7 +456,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 26208,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -471,7 +471,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.7956854,
         "spawnRate": 1.0,
         "size": 0.9991945,
@@ -496,7 +496,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11927039,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -511,7 +511,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.1048051,
         "spawnRate": 0.9983404,
         "size": 1.1457586,
@@ -536,7 +536,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16755866,
         "nightColor": 3805235,
         "strength": 3.0,
@@ -551,7 +551,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4033337,
         "spawnRate": 1.4010216,
         "size": 1.3031793,
@@ -576,7 +576,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12386251,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -591,7 +591,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.3464711,
         "spawnRate": 1.5,
         "size": 1.2543246,
@@ -616,7 +616,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -631,7 +631,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4004905,
         "spawnRate": 1.199681,
         "size": 1.4008887,
@@ -656,7 +656,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 2.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -671,7 +671,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.4957701,
         "size": 1.6994452,
@@ -696,7 +696,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14744319,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -711,7 +711,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -736,7 +736,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16705410,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -751,7 +751,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2981379,
         "spawnRate": 1.199681,
         "size": 1.2000417,
@@ -805,7 +805,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13368575,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -820,7 +820,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -845,7 +845,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12973055,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -860,7 +860,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2014714,
         "spawnRate": 1.4957701,
         "size": 1.5040264,
@@ -885,7 +885,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13104383,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -900,7 +900,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 0.8005904,
         "spawnRate": 1.0,
         "size": 1.4008887,
@@ -925,7 +925,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12713982,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -940,7 +940,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -965,7 +965,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -980,7 +980,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.4957701,
         "size": 1.6994452,
@@ -1005,7 +1005,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1020,7 +1020,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.4957701,
         "size": 1.6994452,
@@ -1045,7 +1045,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1060,7 +1060,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.4957701,
         "size": 1.6994452,
@@ -1085,7 +1085,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1100,7 +1100,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.4957701,
         "size": 1.6994452,
@@ -1125,7 +1125,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1140,7 +1140,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4033337,
         "spawnRate": 1.199681,
         "size": 1.2543246,
@@ -1165,7 +1165,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1180,7 +1180,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.6023526,
         "spawnRate": 1.6971108,
         "size": 1.5040264,
@@ -1205,7 +1205,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1220,7 +1220,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.3521574,
         "spawnRate": 0.7140949,
         "size": 1.352034,
@@ -1245,7 +1245,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1260,7 +1260,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2014714,
         "spawnRate": 0.8029216,
         "size": 1.4008887,
@@ -1285,7 +1285,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1300,7 +1300,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.7492898,
         "spawnRate": 1.0,
         "size": 1.1531065,
@@ -1325,7 +1325,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16769163,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1340,7 +1340,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2043146,
         "spawnRate": 1.0,
         "size": 1.1023322,
@@ -1365,7 +1365,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13759231,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1380,7 +1380,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0024525,
         "spawnRate": 1.0,
         "size": 1.1023322,
@@ -1405,7 +1405,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11993028,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1420,7 +1420,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2952948,
         "spawnRate": 1.3477256,
         "size": 1.2977511,
@@ -1445,7 +1445,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15399935,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1460,7 +1460,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -1485,7 +1485,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16770468,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -1500,7 +1500,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 0.99715906,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -1554,7 +1554,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14811063,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1569,7 +1569,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.3976474,
         "spawnRate": 1.4010216,
         "size": 1.3031793,
@@ -1594,7 +1594,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12058524,
         "nightColor": 1646618,
         "strength": 3.0,
@@ -1609,7 +1609,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.5483332,
         "spawnRate": 1.3477256,
         "size": 1.2488964,
@@ -1634,7 +1634,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16770446,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1649,7 +1649,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2043146,
         "spawnRate": 1.3477256,
         "size": 1.2977511,
@@ -1703,7 +1703,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16765311,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1718,7 +1718,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4004905,
         "spawnRate": 1.3477256,
         "size": 1.2977511,
@@ -1772,7 +1772,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14614427,
         "nightColor": 1448727,
         "strength": 3.0,
@@ -1787,7 +1787,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.5028431,
         "spawnRate": 1.3477256,
         "size": 1.3954605,
@@ -1812,7 +1812,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14546175,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1827,7 +1827,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.5995095,
         "spawnRate": 1.4010216,
         "size": 1.3031793,
@@ -1852,7 +1852,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12517349,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1867,7 +1867,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4957386,
         "spawnRate": 1.5,
         "size": 1.3971894,
@@ -1892,7 +1892,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13887743,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1907,7 +1907,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4033337,
         "spawnRate": 1.0,
         "size": 1.2977511,
@@ -1932,7 +1932,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13957119,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1947,7 +1947,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -1972,7 +1972,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13561855,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -1987,7 +1987,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2012,7 +2012,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16770943,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2027,7 +2027,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.1986284,
         "spawnRate": 1.4543177,
         "size": 1.4008887,
@@ -2081,7 +2081,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16758269,
         "nightColor": 7078005,
         "strength": 3.0,
@@ -2096,7 +2096,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.2952948,
         "spawnRate": 0.7022513,
         "size": 1.0969039,
@@ -2121,7 +2121,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15138815,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2136,7 +2136,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.4543177,
         "size": 1.0,
@@ -2161,7 +2161,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2176,7 +2176,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2201,7 +2201,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14413055,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2216,7 +2216,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2241,7 +2241,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2256,7 +2256,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2281,7 +2281,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11206563,
         "nightColor": 1646618,
         "strength": 3.0,
@@ -2296,7 +2296,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.6535289,
         "spawnRate": 1.4543177,
         "size": 1.5474528,
@@ -2321,7 +2321,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13301503,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2336,7 +2336,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.300981,
         "spawnRate": 1.3003514,
         "size": 1.2977511,
@@ -2361,7 +2361,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13365503,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2376,7 +2376,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2401,7 +2401,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13559295,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2416,7 +2416,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2441,7 +2441,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16770943,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2456,7 +2456,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2510,7 +2510,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16761713,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2525,7 +2525,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.4004905,
         "spawnRate": 1.3477256,
         "size": 1.2977511,
@@ -2579,7 +2579,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 16514985,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2594,7 +2594,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2619,7 +2619,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 11779269,
         "nightColor": 4475475,
         "strength": 3.0,
@@ -2634,7 +2634,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.45451,
         "spawnRate": 1.3003514,
         "size": 1.4985981,
@@ -2659,7 +2659,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2674,7 +2674,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2699,7 +2699,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14350335,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2714,7 +2714,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2739,7 +2739,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 3.0,
@@ -2754,7 +2754,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2779,7 +2779,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2794,7 +2794,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2819,7 +2819,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2834,7 +2834,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2859,7 +2859,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2874,7 +2874,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2899,7 +2899,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12580607,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2914,7 +2914,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.146385,
         "size": 1.4008887,
@@ -2939,7 +2939,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 12710143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2954,7 +2954,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -2979,7 +2979,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 14415103,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -2994,7 +2994,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3019,7 +3019,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -3034,7 +3034,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3059,7 +3059,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 13367295,
         "nightColor": 1183109,
         "strength": 3.0,
@@ -3074,7 +3074,7 @@
         "nightRadius": 40.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3099,7 +3099,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 2.0,
@@ -3114,7 +3114,7 @@
         "nightRadius": 30.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3139,7 +3139,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 2.0,
@@ -3154,7 +3154,7 @@
         "nightRadius": 30.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3179,7 +3179,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 2.0,
@@ -3194,7 +3194,7 @@
         "nightRadius": 30.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
@@ -3219,7 +3219,7 @@
       "nightEndDistance": 6000.0,
       "nightFogDensity": 1.0,
       "haze": {
-        "enabled": true,
+        "enabled": false,
         "color": 15398143,
         "nightColor": 3866805,
         "strength": 2.0,
@@ -3234,7 +3234,7 @@
         "nightRadius": 30.0
       },
       "airHaze": {
-        "enabled": true,
+        "enabled": false,
         "intensity": 1.0,
         "spawnRate": 1.0,
         "size": 1.0,
