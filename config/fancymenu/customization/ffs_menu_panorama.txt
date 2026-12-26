@@ -227,7 +227,7 @@ element {
 
 element {
   button_element_executable_block_identifier = 6889e053-a627-4d91-8bb7-e4e0969eb29b-1795199900714
-  [executable_action_instance:6420ce33-bde1-487e-a747-7a0ffaa536f4-1795199900714][action_type:joinserver] = 82.38.148.157:25566
+  [executable_action_instance:6420ce33-bde1-487e-a747-7a0ffaa536f4-1795199900714][action_type:joinserver] = n192.pufferfish.host:25565
   [executable_block:6889e053-a627-4d91-8bb7-e4e0969eb29b-1795199900714][type:generic] = [executables:6420ce33-bde1-487e-a747-7a0ffaa536f4-1795199900714;]
   backgroundnormal = [source:local]/config/fancymenu/assets/btn_normal.png
   backgroundhovered = [source:local]/config/fancymenu/assets/btn_hover.png

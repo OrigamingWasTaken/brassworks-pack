@@ -1694,11 +1694,11 @@ hash = "3a427a2db118036c659f7f35c0564104a1136fc92f5b2ce72000a205dcfc7eef"
 
 [[files]]
 file = "config/fancymenu/customization/ffs_menu_fanart.txt"
-hash = "4627ec1bcbac2fe790f7ecec3676e18c3b41c4dc2ea247a2f2c7a3e1f88d37cc"
+hash = "b7fdcec92b6d912faa9b153e538c45272b32d36131d9de3167e1728112fd44dc"
 
 [[files]]
 file = "config/fancymenu/customization/ffs_menu_panorama.txt"
-hash = "3717a56f4763fc5cba5dfb08decc112b18761b447d75d7d229dabebab30c9d6c"
+hash = "dc26face19166f6f2cf8216d902239e58bf2bcaf97800b7f37a9b8461dc86e66"
 
 [[files]]
 file = "config/fancymenu/legacy_checklist.txt"
