@@ -2566,7 +2566,7 @@ hash = "719f6c2c7896456e38ab5fad22166f9ea345ac9be77fed3b826f3d7c5e6c4de1"
 
 [[files]]
 file = "config/resourcepackoverrides.json"
-hash = "f64fff4b9e462c345243bf763a3e6719e3f97ed3ad726b8d5fcc3f2520a59bbb"
+hash = "ffbb706653ceea821d91c66e380abe9e3e17f1039ea7386fe4674d3f08a50e04"
 
 [[files]]
 file = "config/resourcify.json"
@@ -3062,7 +3062,7 @@ hash = "7f09603abcab53bbd92687830f982452d3fb84e15b43c584d33fbf2fb1d6df72"
 
 [[files]]
 file = "config/voxyseedgen.json"
-hash = "0566ea003e4bf2bdd1439906a64a4377499c1254b36aebcc9281a56e16b3c181"
+hash = "7025c332268338e18506c9ac58e35228499fe338b97bd80eb3b6015b604601ca"
 
 [[files]]
 file = "config/vsfluidlink-server.toml"
@@ -5424,28 +5424,8 @@ hash = "eb32394b065f923d7ca504acb25e869f9fa08352e04c82f47d2ce77f861228f0"
 metafile = true
 
 [[files]]
-file = "resourcepacks/create-lootr.pw.toml"
-hash = "6774d90dd525b77c08814f8cdeaaa5fdf2d4dc265d45c9a7a3bfcd2da2494981"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
-hash = "119568564ea1fa71cb3e06ccf68d7f5930f7697974c9e1a3ded9aac7562c402b"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-sophisticated-storages.pw.toml"
-hash = "f5d05b4f84ddc8f00039034411a0fe8762d5be3f8a7f8adb70dbd9cd027da6c4"
-metafile = true
-
-[[files]]
 file = "resourcepacks/create-style-gui.pw.toml"
 hash = "8f98e81c43e65782d756fcb5f38139061b62cd87b5223d9dd8222c7992abce90"
-metafile = true
-
-[[files]]
-file = "resourcepacks/create-trash-cans.pw.toml"
-hash = "d9c0be553892a98acae114ffcec990fc62119e2b55702045023bc84ab12883c8"
 metafile = true
 
 [[files]]
@@ -5456,11 +5436,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/ftb-quests-create.pw.toml"
 hash = "5391ff835a4d5bea78ce045ceea1cfcca8471f85f9208a7c823c55b224e5d272"
-metafile = true
-
-[[files]]
-file = "resourcepacks/just-expressions.pw.toml"
-hash = "11366386d00f8e7d47d336ce817aaee6fd1b34bcee99f9354f3cd4f72b84d3de"
 metafile = true
 
 [[files]]

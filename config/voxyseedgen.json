@@ -4,7 +4,7 @@
   "waterFeatures": true,
   "foliage": true,
   "detailByDistance": true,
-  "continuous": true,
+  "continuous": false,
   "debug": false,
   "serverGeneration": false,
   "serverSeeds": {},
