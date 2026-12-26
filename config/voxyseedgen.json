@@ -6,11 +6,8 @@
   "detailByDistance": true,
   "continuous": true,
   "debug": false,
-  "serverGeneration": true,
-  "serverSeeds": {
-    "n192.pufferfish.host": 6876558788811987025,
-    "n192.pufferfish.host:25565": 6876558788811987025
-  },
+  "serverGeneration": false,
+  "serverSeeds": {},
   "realChunks": false,
   "realChunkRadius": 32,
   "renderDistance": 0,

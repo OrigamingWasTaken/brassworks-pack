@@ -3058,11 +3058,11 @@ hash = "5bb7c7f565c3dd523722d535635da30ade7db5ba629982a132329749df1e96d1"
 
 [[files]]
 file = "config/voxyseedgen-server.json"
-hash = "11273624122dd2acce73155e38d8bbab774c73731da80f0a4274881376ab3a02"
+hash = "7f09603abcab53bbd92687830f982452d3fb84e15b43c584d33fbf2fb1d6df72"
 
 [[files]]
 file = "config/voxyseedgen.json"
-hash = "f424236fdaf025ab9a41153ac5eddd78ef60f776d10faccde5bcf5ee2af4b744"
+hash = "0566ea003e4bf2bdd1439906a64a4377499c1254b36aebcc9281a56e16b3c181"
 
 [[files]]
 file = "config/vsfluidlink-server.toml"
