@@ -1033,10 +1033,6 @@ file = "config/create-stuff-additions.toml"
 hash = "d6cb54312eaf10821b8fdbd0d07cb1f5bcce1c5fa26482495e3ca116e52718c1"
 
 [[files]]
-file = "config/create_aero_radar-server.toml"
-hash = "7d567e9d4e86f387c566e5aa2b013a39d36c32714f67ac824a7698c96dfef116"
-
-[[files]]
 file = "config/create_aeronautics_automated_logistics-client.toml"
 hash = "9d6a32a21e0a6f9031da28b1a22dc4811a90db447acb2ad23466745677e5ad67"
 
@@ -3504,11 +3500,6 @@ hash = "f13994485d9005720181e64c20c8b20204edea6749030877fdcbe0b6fd6de443"
 metafile = true
 
 [[files]]
-file = "mods/create-aero-radars.pw.toml"
-hash = "4abc8f3793ea18a02038b7587a09949480912f7231c2f696292dcbff78309ca9"
-metafile = true
-
-[[files]]
 file = "mods/create-aeronautics-automated-logistics.pw.toml"
 hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
 metafile = true
@@ -3851,11 +3842,6 @@ metafile = true
 [[files]]
 file = "mods/create-propulsion-simulated.pw.toml"
 hash = "b577c9af1b50462a1a6ac81c41dc31812df51fafeccfe7a60a8fedf5fe302fba"
-metafile = true
-
-[[files]]
-file = "mods/create-radars.pw.toml"
-hash = "8b0901e2817876e7f6af0d92ad3fc442895d0744bf65734c939f17052266b217"
 metafile = true
 
 [[files]]
@@ -4215,7 +4201,7 @@ metafile = true
 
 [[files]]
 file = "mods/extra-gauges.pw.toml"
-hash = "e3bd311895edaa17ff1767e73da76eed2c05ea060bcc4684ad6d9089a1cf16d6"
+hash = "eaa28c53c22e9f5f35541145a51ab3f2e5a76bfd6a70f663a1099c40dff12ef4"
 metafile = true
 
 [[files]]
