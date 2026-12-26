@@ -1850,7 +1850,7 @@ hash = "f5d782e78515c70d1e49078f776ce16aa8a05879b2034de0ceb79bea7a05a545"
 
 [[files]]
 file = "config/fml.toml"
-hash = "c879030b2b24ad6171c3a97b5cf7f8a7f8456721741d283c71c98d61c304f941"
+hash = "da90a56a0201c811bf7f2217c4f0f85f6003d462e06f34397d52fab05076946b"
 
 [[files]]
 file = "config/freecam.json5"
@@ -3127,6 +3127,10 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 [[files]]
 file = "config/zume.json5"
 hash = "8e23412c587a2350337de184b152a297778b3760f8b40dc5c2aac29f4b7a8cd3"
+
+[[files]]
+file = "dnd.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "kubejs/README.txt"
