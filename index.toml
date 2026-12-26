@@ -1905,6 +1905,110 @@ file = "config/ftbquests-client.snbt"
 hash = "e00319bb1ca25152cb42aea682e0167eb0930d4fa9f7bc02b4218c51f3540d76"
 
 [[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "003ef23a168f97c15b1ae79859cef8522cdb063c905809060432f8dc12b7d23b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aeronautics.snbt"
+hash = "1f6b0946b028542daf837c8aebd6dea4b46dd3191a16593a891a1435308cf93a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aeroworks.snbt"
+hash = "2d8dcd618501c3cf15d543877aadf1a80785c5b5cff061e9117e25de0e09e931"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/cc_tweaked.snbt"
+hash = "2e6ff5f6bc934f0b51011cd4a43123f19bcbd0a043a7654bee3965af1e07538c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/confectionary.snbt"
+hash = "d1f34d7ce22afae4c91879207a6a2526a8da998b2d70c39997042b85e727c63d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/connected.snbt"
+hash = "fc05766fc0785298b10a48333fef84323663ebbe7b37a5bf5066a6de7f5b0c7b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/crafts_and_additions.snbt"
+hash = "65632156d363fa80a4306963912c5fc26c2ceadc2a6f0a04e56a715d83152b18"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_58fd0ddd46ef0a83.snbt"
+hash = "57ec2f64dfcf2505b9cc3c63a913ffc8d61aa9dc74bde1602a72df59d8362074"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_big_cannons.snbt"
+hash = "3162779b2e52a3dd83ac7af83171863f179aec04137ac3e0f46018c8796a7e1a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_deep_seas.snbt"
+hash = "bd2eefb9831107d6d3def54fbe43dfa2fb3aa4147cdb657ce3c5eb59fe5c142a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_diesel_generators.snbt"
+hash = "632393b11bd496b52d233250f311438fe2769616ddf671d5568e7ef4e7a9f6ea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_stuff_and_additions.snbt"
+hash = "49d9fa419684a5f792d2d951c30238c47c065505f987053e37edc5792d57e7a3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/enchantment_industry.snbt"
+hash = "1bdfee77951f7955ecf5f7bc2c84c32eb006e0b2d55e7f7d9febf7512203104e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
+hash = "d53f7065714fa4618207e0e08d396a6045754701f7a3ea1c9e7d9c7cfff43b54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/flight_control.snbt"
+hash = "b549cd6449ef37aaa3e35d63b8a636479ba1a7a4e530c4690ef4e5ebe8da4f63"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gadgets_and_gizmos.snbt"
+hash = "ccd610c6980c6483ab5d8111fca318a930cb97e3eb70472b1c8d7f9882828b2a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/handy_stuff.snbt"
+hash = "b6de7496e39f686d2d034db6042a263a2a2d4eaf58fee78285290a1541e076f2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mob_spawners.snbt"
+hash = "6807bb62218634dcdb584af7a5c935206b2e8de81c1170287464e1950fd330bd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/propulsion.snbt"
+hash = "5f90ba9ca849ba9f925a232c839c8557309d0306ce5693f49a2227de21fea4ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sophisticated_systems.snbt"
+hash = "8a77549001bb0d34ec785dab4a18446a8ee3c9e8d23f0d9fcfdd2cfd51961654"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/synaxis.snbt"
+hash = "f296d352022adf77f3e939b389e3db82d6098b34d261545bd9e52670c0977614"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/trading_floor.snbt"
+hash = "21b46501773ed69de545f1f9e6c21e7a9d45e74d19549f40726c12fb22574cc6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/welcome_chapter.snbt"
+hash = "dabe8ce14976acb1a5e428cdb5eab5d9f780f9d3a9f0a61d4e4849bb6dbbdabf"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "9c6061cc910b74335fc190642beef1db067ba8f3cdf9ed1f3f6b6a286b2407e8"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "be7a912cb368ff126a62adaaa099b2ff3a0b8aa0cdef36ce3a80d261afedaa5f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/0094fb81ef8c9ec7.snbt"
+hash = "8f0a4a76a1aa2a24bfb9c965301c739e6778629d97eae7dd0981f18c477c6d2a"
+
+[[files]]
 file = "config/ftbquestsentityvis/client.toml"
 hash = "343375cb625027e3489a2e49a69bd3e8f24d435306d8ac75b1ce656406c5bd59"
 
@@ -2459,6 +2563,10 @@ hash = "d342648cb4bb868b5b7c35be309df7178acea81209c91182b8f88e433bad6ded"
 [[files]]
 file = "config/resourceful-config-web.json"
 hash = "719f6c2c7896456e38ab5fad22166f9ea345ac9be77fed3b826f3d7c5e6c4de1"
+
+[[files]]
+file = "config/resourcepackoverrides.json"
+hash = "f64fff4b9e462c345243bf763a3e6719e3f97ed3ad726b8d5fcc3f2520a59bbb"
 
 [[files]]
 file = "config/resourcify.json"
@@ -4799,6 +4907,11 @@ hash = "4b6657d982c56df148f6a7691eb72c17b81f20d9531adb1436aa8866009a37c4"
 metafile = true
 
 [[files]]
+file = "mods/resource-pack-overrides.pw.toml"
+hash = "b8101dca20d054277d99e75b43dd8db44dea64a761d2ab69fdda9f6d59d9e6f1"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
 metafile = true
@@ -5299,6 +5412,51 @@ metafile = true
 [[files]]
 file = "mods/zume.pw.toml"
 hash = "165466fe8e528309d95875396f2a5e13c0bab7bcb0c1134d1fd5f3a935d488f5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/ccc.pw.toml"
+hash = "eb32394b065f923d7ca504acb25e869f9fa08352e04c82f47d2ce77f861228f0"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-lootr.pw.toml"
+hash = "6774d90dd525b77c08814f8cdeaaa5fdf2d4dc265d45c9a7a3bfcd2da2494981"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-backpacks.pw.toml"
+hash = "119568564ea1fa71cb3e06ccf68d7f5930f7697974c9e1a3ded9aac7562c402b"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-sophisticated-storages.pw.toml"
+hash = "f5d05b4f84ddc8f00039034411a0fe8762d5be3f8a7f8adb70dbd9cd027da6c4"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-style-gui.pw.toml"
+hash = "8f98e81c43e65782d756fcb5f38139061b62cd87b5223d9dd8222c7992abce90"
+metafile = true
+
+[[files]]
+file = "resourcepacks/create-trash-cans.pw.toml"
+hash = "d9c0be553892a98acae114ffcec990fc62119e2b55702045023bc84ab12883c8"
+metafile = true
+
+[[files]]
+file = "resourcepacks/evil-air-fixer.pw.toml"
+hash = "17294ba3b51d137d39b97a745528bc90139044a6c272465b2ad8c62be75765fc"
+metafile = true
+
+[[files]]
+file = "resourcepacks/ftb-quests-create.pw.toml"
+hash = "5391ff835a4d5bea78ce045ceea1cfcca8471f85f9208a7c823c55b224e5d272"
+metafile = true
+
+[[files]]
+file = "resourcepacks/just-expressions.pw.toml"
+hash = "11366386d00f8e7d47d336ce817aaee6fd1b34bcee99f9354f3cd4f72b84d3de"
 metafile = true
 
 [[files]]

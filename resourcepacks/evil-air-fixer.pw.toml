@@ -1,0 +1,13 @@
+name = "Evil Air Fixer"
+filename = "EvilAirFixer.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/sXuv5XoP/versions/r4TklNYz/EvilAirFixer.zip"
+hash-format = "sha512"
+hash = "3e0137ebaf47c40013e381069caab573584ba2d8ff5c08a44ecdf7a5d2ad18dc8ab20de0427d552b8988a368abbe26bcdc64ea15dc62c831f7ee7ec1551202ae"
+
+[update]
+[update.modrinth]
+mod-id = "sXuv5XoP"
+version = "r4TklNYz"

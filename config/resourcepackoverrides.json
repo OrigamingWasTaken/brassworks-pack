@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "failed_reloads_per_session": 5,
+  "default_packs": [
+    "vanilla",
+    "fabric",
+    "mod_resources",
+    "moonlight:merged_pack",
+    "file/EvilAirFixer.zip",
+    "file/Create Style Interface 1.21 - v0.3.zip",
+    "file/Create LootR Chest.zip",
+    "file/CreateSophBackpacks.zip",
+    "file/CreateSophiStorage.zip",
+    "file/create-trash-cans-1.2.zip",
+    "file/ccc.zip",
+    "file/JustExpressions_v1.2.1.zip",
+    "file/Create FTB Quests 1.0.zip"
+  ],
+  "pack_overrides": {
+    "file/EvilAirFixer.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/Create Style Interface 1.21 - v0.3.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/Create LootR Chest.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/CreateSophBackpacks.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/CreateSophiStorage.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/create-trash-cans-1.2.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/ccc.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/JustExpressions_v1.2.1.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    },
+    "file/Create FTB Quests 1.0.zip": {
+      "required": true,
+      "hidden": true,
+      "force_compatible": true
+    }
+  }
+}
