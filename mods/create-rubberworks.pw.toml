@@ -1,13 +1,13 @@
 name = "Create: Rubberworks"
-filename = "rubberworks-neoforge-1.21.1-1.1.4.jar"
+filename = "rubberworks-neoforge-1.21.1-1.1.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/v2rl0YB8/versions/OrJgSgjC/rubberworks-neoforge-1.21.1-1.1.4.jar"
-hash-format = "sha512"
-hash = "074f519e9f16ceeca6118aac89a2c2bb8db743ba332ea49af52567b1b0cd03304dd50478d7d845c5302ea4c9726a3aaa464b69e31443073c87b533fcdd09b798"
+hash-format = "sha1"
+hash = "ea59d82684d8cf0092ada95bb904abcf6c6c93ab"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "v2rl0YB8"
-version = "OrJgSgjC"
+[update.curseforge]
+file-id = 10370230
+project-id = 1425758

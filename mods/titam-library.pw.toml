@@ -1,0 +1,13 @@
+name = "Titam Library"
+filename = "titamlib-neoforge-1.21.1-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "511f5561b9f6ab46ed835ebabfd29b8b45835f38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10400882
+project-id = 1862541

@@ -1,13 +1,13 @@
 name = "Beltborne Lanterns: Accessories Layer"
-filename = "bl_accessories_layer-1.2.2-neoforge+1.21.1.jar"
+filename = "bl_accessories_layer-1.2.3-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/geZ7ilkE/versions/217aqMLc/bl_accessories_layer-1.2.2-neoforge%2B1.21.1.jar"
-hash-format = "sha512"
-hash = "cfee104af6e496689805aa31eb2540df2c2da653cc269217d279a862d441bb60d000f950974a55078f815cc5bced054ed448fa04acf2dc0af964532b579d09ad"
+hash-format = "sha1"
+hash = "e37d7a9e049991384f11bc0963787f91acfb204f"
+mode = "metadata:curseforge"
 
 [update]
-[update.modrinth]
-mod-id = "geZ7ilkE"
-version = "217aqMLc"
+[update.curseforge]
+file-id = 9474635
+project-id = 1342341

@@ -1,13 +1,13 @@
 name = "FTB Quests Entity Visualization"
-filename = "ftbquestsentityvis-1.13.0-1.21.1-neoforge.jar"
+filename = "ftbquestsentityvis-1.13.1-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5yC9BlYm/versions/boy2jwus/ftbquestsentityvis-1.13.0-1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/5yC9BlYm/versions/QCmG3ZT4/ftbquestsentityvis-1.13.1-1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "03529822894109a4535504d23d72fb6b780144ea04b3e95440ac5e6af51b89cbfc24e1c7ad3fbe1126a41533685b54993796257c0173b04fdaaf21977376dec4"
+hash = "d46595a3423d56240af6012ed845ff3bd31cf0baddf6d28030b159187f2ebddc0f6897d99ebecf678b2c85ab118b7ee80194c2dae460766606d7b1af9afdc4af"
 
 [update]
 [update.modrinth]
 mod-id = "5yC9BlYm"
-version = "boy2jwus"
+version = "QCmG3ZT4"

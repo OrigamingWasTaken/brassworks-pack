@@ -1,0 +1,13 @@
+name = "Create:Pivotal"
+filename = "Create_Pivotal-1.21.1-0.2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3af425d7fbf8213064d00e8cbcfdce4acf170e77"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10121624
+project-id = 1847424
