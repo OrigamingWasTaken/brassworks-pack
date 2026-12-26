@@ -2949,6 +2949,10 @@ file = "config/voxy-config.json"
 hash = "5bb7c7f565c3dd523722d535635da30ade7db5ba629982a132329749df1e96d1"
 
 [[files]]
+file = "config/voxyseedgen-server.json"
+hash = "11273624122dd2acce73155e38d8bbab774c73731da80f0a4274881376ab3a02"
+
+[[files]]
 file = "config/vsfluidlink-server.toml"
 hash = "dd632397a47ee8924601cb367471eb833750c1c1e6fd22075fe46e52722cc8d6"
 
@@ -4252,7 +4256,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
-hash = "a0b3083a1577130adb77867a6f8b6cf0c5bdd3c0c8b2995fa8b5fca323ed09a0"
+hash = "981e52e1c4a97465921342f556cced335c6c75cdb050e9fc528d52cf4ff88b79"
 metafile = true
 
 [[files]]
@@ -4816,7 +4820,7 @@ metafile = true
 
 [[files]]
 file = "mods/roxy.pw.toml"
-hash = "4e3d66465c1fb0d068a0b012d1f96a51503d70e544fa9ae78fa2148bf59f43d4"
+hash = "80b7a22b088aa75720dcd25ce6f71400c4605bd9e63aed1bc6eaceaef73e5cc1"
 metafile = true
 
 [[files]]
@@ -5185,6 +5189,11 @@ metafile = true
 [[files]]
 file = "mods/voicemessages.pw.toml"
 hash = "53996903e0d0f5790ad7714e768e6ef8b75b2a7548c67c2d6d35d4021735d65e"
+metafile = true
+
+[[files]]
+file = "mods/voxy-seedgen.pw.toml"
+hash = "d9530c9fca47cd383d066a1fae06f56524b4311225d48d5b1eac7a9f6526aa89"
 metafile = true
 
 [[files]]
