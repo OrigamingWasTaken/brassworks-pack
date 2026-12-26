@@ -550,7 +550,7 @@ hash = "40cff1947aa79cfaf5a91ab8a7dff7e51f17173771c5bae8ac5e2d1f954d3762"
 
 [[files]]
 file = "config/ambientfog/biome_fog.json"
-hash = "616632100ec9c21576fcb3b940eb4a1450cafefefbcb8b14ef3bb009c651c28c"
+hash = "2490544699e90dad362b8b7d374f0a60b2f9280e1b25b8ca232953f253cc056b"
 
 [[files]]
 file = "config/ambientsounds-client.json"

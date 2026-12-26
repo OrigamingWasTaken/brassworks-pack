@@ -4,7 +4,7 @@
   "firstWorldHintShown": true,
   "sodiumFogOcclusionAutoDisabled": true,
   "sodiumCloudDistanceAutoSet": true,
-  "masterEnabled": true,
+  "masterEnabled": false,
   "airHazeEnabled": false,
   "airHazeIntensity": 1.0,
   "airHazeSpawnRate": 1.0,
