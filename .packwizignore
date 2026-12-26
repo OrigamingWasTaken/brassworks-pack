@@ -4,3 +4,4 @@ config/emi-accelerator/stack-cache.emic
 config/emi-accelerator/reload-timings.json
 config/fancymenu/user_variables.db
 README.md
+config/chunky/tasks/

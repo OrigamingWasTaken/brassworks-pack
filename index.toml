@@ -897,10 +897,6 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
-file = "config/chunky/tasks/minecraft/overworld.properties"
-hash = "d549c144f099eb628e2aea624dc3a772ecad58a755ef621454ed5aeb655621c8"
-
-[[files]]
 file = "config/citadel-common.toml"
 hash = "95d2d649bb8fbc282b539ae01db3e2a37b3c68aa998a1e7ce60fa8732748e1f7"
 
